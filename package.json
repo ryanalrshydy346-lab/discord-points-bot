@@ -1,0 +1,14 @@
+{
+  "name": "professional-points-bot",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.9.1",
+    "discord.js": "^14.21.0",
+    "dotenv": "^17.4.2",
+    "quick.db": "^9.1.7"
+  }
+}
